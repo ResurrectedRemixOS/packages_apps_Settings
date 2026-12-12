@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="rr_color_x_reality" translatable="false">X-Reality</string>
+    <string name="rr_color_triluminous_pro" translatable="false">Triluminous Pro</string>
+    <string name="rr_color_vivid">Vivid</string>
+    <string name="rr_color_cinema">Cinema</string>
+    <string name="rr_color_reading">Reading</string>
+</resources>

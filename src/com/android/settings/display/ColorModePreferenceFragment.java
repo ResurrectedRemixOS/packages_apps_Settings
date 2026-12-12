@@ -302,6 +302,7 @@ public class ColorModePreferenceFragment extends RadioButtonPickerFragment {
                 || colorMode == COLOR_MODE_BOOSTED
                 || colorMode == COLOR_MODE_SATURATED
                 || colorMode == COLOR_MODE_AUTOMATIC
+                || ColorDisplayManager.isColorPreset(colorMode)
                 || (colorMode >= VENDOR_COLOR_MODE_RANGE_MIN
                 && colorMode <= VENDOR_COLOR_MODE_RANGE_MAX);
     }

@@ -19,13 +19,18 @@ import android.content.Context
 import android.content.res.Resources
 import android.hardware.display.ColorDisplayManager
 import android.hardware.display.ColorDisplayManager.*
-import android.util.Log
 
 import com.android.settings.R
 
 object ColorModeUtils {
 
-    private val TAG = "ColorModeUtils"
+    private val presetLabels = linkedMapOf(
+        COLOR_MODE_X_REALITY to R.string.rr_color_x_reality,
+        COLOR_MODE_TRILUMINOUS_PRO to R.string.rr_color_triluminous_pro,
+        COLOR_MODE_VIVID to R.string.rr_color_vivid,
+        COLOR_MODE_CINEMA to R.string.rr_color_cinema,
+        COLOR_MODE_READING to R.string.rr_color_reading,
+    )
 
     @JvmStatic
     fun getColorModeMapping(resources: Resources): Map<Int, String> {
@@ -48,7 +53,7 @@ object ColorModeUtils {
                             colorMode <= VENDOR_COLOR_MODE_RANGE_MAX)
         }
 
-        return colorModesToSummaries
+        return colorModesToSummaries + presetLabels.mapValues { resources.getString(it.value) }
     }
 
     @JvmStatic
@@ -60,6 +65,10 @@ object ColorModeUtils {
         getColorModeMapping(context.resources)[getColorMode(context)] ?: ""
 
     @JvmStatic
-    fun getAvailableColorModes(context: Context): IntArray =
-        context.getResources().getIntArray(com.android.internal.R.array.config_availableColorModes)
+    fun getAvailableColorModes(context: Context): IntArray {
+        val modes = context.resources.getIntArray(com.android.internal.R.array.config_availableColorModes)
+        if (!ColorDisplayManager.supportsColorPresets(context)) return modes
+        // Keep the device's order and append the presets to the same radio group.
+        return modes + presetLabels.keys.filterNot { it in modes }
+    }
 }
