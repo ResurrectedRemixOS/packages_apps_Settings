@@ -53,13 +53,29 @@ public class BatteryHeaderTextPreference extends Preference implements GroupSect
         }
     }
 
+    private BatteryDashboardPreference mDashboard;
+
+    void setDashboard(BatteryDashboardPreference dashboard) {
+        mDashboard = dashboard;
+        setVisible(false);
+        mDashboard.setEstimate(mText, mContentDescription);
+    }
+
     void setText(@Nullable CharSequence text) {
         mText = text;
-        notifyChanged();
+        if (mDashboard != null) {
+            mDashboard.setEstimate(mText, mContentDescription);
+        } else {
+            notifyChanged();
+        }
     }
 
     void setContentDescription(@Nullable CharSequence contentDescription) {
         mContentDescription = contentDescription;
-        notifyChanged();
+        if (mDashboard != null) {
+            mDashboard.setEstimate(mText, mContentDescription);
+        } else {
+            notifyChanged();
+        }
     }
 }
