@@ -1,0 +1,36 @@
+<resources>
+    <string name="rr_dash_battery">Battery</string>
+    <string name="rr_dash_surface">Surface</string>
+    <string name="rr_dash_cpu">CPU</string>
+    <string name="rr_dash_gpu">GPU</string>
+    <string name="rr_dash_usb">USB</string>
+    <string name="rr_dash_modem">Modem</string>
+    <string name="rr_dash_soc">SoC</string>
+    <string name="rr_dash_temp">%1$.1f °C</string>
+    <string name="rr_dash_choice">%1$s · %2$s</string>
+    <string name="rr_dash_sensor">Temperature sensor</string>
+    <string name="rr_dash_now">Now</string>
+    <string name="rr_dash_start">60 s ago</string>
+    <string name="rr_dash_more">%1$s ▾</string>
+    <string name="rr_dash_sensor_name">%1$s · %2$s</string>
+    <string-array name="rr_dash_status">
+        <item>Normal</item>
+        <item>Light</item>
+        <item>Moderate</item>
+        <item>Severe</item>
+        <item>Critical</item>
+        <item>Emergency</item>
+        <item>Shutdown</item>
+    </string-array>
+    <string name="rr_dash_severity">Thermal status · %1$s</string>
+    <string-array name="rr_dash_ranges">
+        <item>Live</item><item>1h</item><item>2h</item><item>6h</item><item>12h</item><item>24h</item>
+    </string-array>
+    <string name="rr_dash_hours">%1$d h ago</string>
+    <string name="rr_dash_level">Battery level</string>
+    <string name="rr_dash_charging">Charging</string>
+    <string name="rr_dash_stats">Low %1$.1f° · Avg %2$.1f° · Peak %3$.1f°</string>
+    <string name="rr_dash_gap">No readings</string>
+    <string name="rr_dash_temperature">Temperature</string>
+    <string name="rr_dash_live">Live</string>
+</resources>
