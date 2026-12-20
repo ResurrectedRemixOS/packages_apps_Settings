@@ -6440,6 +6440,12 @@
                  android:permission="android.permission.BIND_JOB_SERVICE"
                  android:exported="false" />
 
+        <!-- RR Backup takes RR customizations into its snapshots through this. -->
+        <provider android:name="com.resurrection.settings.backup.RemixBackupProvider"
+                  android:authorities="com.resurrection.settings.backup"
+                  android:permission="android.permission.BACKUP"
+                  android:exported="true" />
+
         <activity android:name="com.resurrection.settings.FontActivity"
                   android:exported="false"
                   android:label="@string/remixer_fonts"
