@@ -25,7 +25,7 @@ import android.os.Looper;
 import android.provider.Settings;
 
 /** Common code for long press power settings shared between controllers. */
-final class PowerMenuSettingsUtils {
+public final class PowerMenuSettingsUtils {
 
     /** Setting storing the current behaviour of long press power. */
     private static final String POWER_BUTTON_LONG_PRESS_SETTING =
