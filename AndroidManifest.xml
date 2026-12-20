@@ -6440,6 +6440,10 @@
                  android:permission="android.permission.BIND_JOB_SERVICE"
                  android:exported="false" />
 
+        <activity android:name="com.resurrection.settings.animations.AnimationStudioActivity"
+                  android:exported="false"
+                  android:label="@string/rr_anim_title"
+                  android:theme="@style/Theme.Settings.NoActionBar" />
         <activity android:name="com.resurrection.settings.FontActivity"
                   android:exported="false"
                   android:label="@string/remixer_fonts"
