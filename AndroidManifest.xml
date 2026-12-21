@@ -6399,6 +6399,18 @@
             <meta-data android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
                        android:value="@string/menu_key_remixer"/>
         </activity>
+        <activity android:name="Settings$RemixerLockWidgetsActivity"
+                  android:label="@string/lockscreen_widgets_title"
+                  android:exported="true">
+            <intent-filter>
+                <action android:name="com.resurrection.settings.LOCK_WIDGETS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
+                       android:value="com.resurrection.settings.lockwidgets.LockWidgetsSettings" />
+            <meta-data android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                       android:value="@string/menu_key_remixer"/>
+        </activity>
         <activity android:name="Settings$RemixerBackupActivity"
                   android:label="@string/backup_title"
                   android:exported="true">

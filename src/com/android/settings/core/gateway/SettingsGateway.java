@@ -226,6 +226,7 @@ import com.resurrection.settings.RemixerSettings;
 import com.resurrection.settings.backup.BackupSettings;
 import com.resurrection.settings.chargereport.ChargeReportSettings;
 import com.resurrection.settings.display.EyeComfortSettings;
+import com.resurrection.settings.lockwidgets.LockWidgetsSettings;
 import com.resurrection.settings.nowbar.NowBarSettings;
 import com.resurrection.settings.nowbar.NowBarShowSettings;
 import com.resurrection.settings.modes.RemixModesSettings;
@@ -374,6 +375,7 @@ public class SettingsGateway {
             StorageDashboardFragment.class.getName(),
             SystemDashboardFragment.class.getName(),
             RemixerSettings.class.getName(),
+            LockWidgetsSettings.class.getName(),
             NowBarSettings.class.getName(),
             NowBarShowSettings.class.getName(),
             RemixModesSettings.class.getName(),

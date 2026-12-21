@@ -602,6 +602,7 @@ public class Settings extends SettingsActivity {
     // Top level categories for new IA
     public static class RemixerSettingsActivity extends SettingsActivity {}
     public static class RemixerNowBarActivity extends SettingsActivity {}
+    public static class RemixerLockWidgetsActivity extends SettingsActivity {}
     public static class RemixerBackupActivity extends SettingsActivity {}
     public static class RemixerChargeReportActivity extends SettingsActivity {}
     public static class RemixerEyeComfortActivity extends SettingsActivity {}
