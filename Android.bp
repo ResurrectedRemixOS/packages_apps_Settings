@@ -134,6 +134,7 @@ settings_android_library {
         "RRWorkbenchLib",
         "RRIslandViewsLib",
         "RRDepthViewsLib",
+        "RRLockWidgetsViewsLib",
         "tensorflowlite_java",
         "SettingsLibActivityEmbedding",
         "SettingsLibService",
