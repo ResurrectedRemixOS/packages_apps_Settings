@@ -6511,9 +6511,14 @@
                   android:label="@string/workbench_settings_title"
                   android:theme="@style/Theme.Settings.NoActionBar" />
         <activity android:name="com.resurrection.settings.nowplaying.NowPlayingActivity"
-                  android:exported="false"
+                  android:exported="true"
                   android:label="@string/now_playing_title"
-                  android:theme="@style/Theme.Settings.NoActionBar" />
+                  android:theme="@style/Theme.Settings.NoActionBar">
+            <intent-filter>
+                <action android:name="com.resurrection.settings.NOW_PLAYING" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
         <activity android:name="com.resurrection.settings.charging.ChargingAnimationActivity"
                   android:exported="false"
                   android:label="@string/charging_animation_title"
