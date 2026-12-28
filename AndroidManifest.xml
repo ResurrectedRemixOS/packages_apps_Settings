@@ -6458,9 +6458,9 @@
                   android:permission="android.permission.BACKUP"
                   android:exported="true" />
 
-        <activity android:name="com.resurrection.settings.animations.AnimationStudioActivity"
+        <activity android:name="com.resurrection.settings.transitions.TransitionsActivity"
                   android:exported="false"
-                  android:label="@string/rr_anim_title"
+                  android:label="@string/transitions_title"
                   android:theme="@style/Theme.Settings.NoActionBar" />
         <activity android:name="com.resurrection.settings.FontActivity"
                   android:exported="false"
