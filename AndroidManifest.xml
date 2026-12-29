@@ -6506,6 +6506,10 @@
                   android:exported="false"
                   android:label="@string/icon_colors_title"
                   android:theme="@style/Theme.Settings.NoActionBar" />
+        <activity android:name="com.resurrection.settings.callicon.CallIconsActivity"
+                  android:exported="false"
+                  android:label="@string/call_icons_title"
+                  android:theme="@style/Theme.Settings.NoActionBar" />
         <activity android:name="com.resurrection.settings.screenoff.ScreenOffActivity"
                   android:exported="false"
                   android:label="@string/screen_off_title"
