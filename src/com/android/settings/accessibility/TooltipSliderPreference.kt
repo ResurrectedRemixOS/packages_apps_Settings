@@ -19,6 +19,7 @@ import android.content.Context
 import android.os.Parcel
 import android.os.Parcelable
 import android.util.AttributeSet
+import android.view.AbsSavedState
 import android.view.ViewGroup
 import androidx.core.view.isVisible
 import androidx.preference.PreferenceViewHolder
@@ -130,10 +131,10 @@ constructor(context: Context, attrs: AttributeSet? = null, defStyleAttr: Int = 0
         }
     }
 
-    class SavedState : BaseSavedState {
+    class SavedState : AbsSavedState {
         var needsQSTooltipReshow = false
 
-        internal constructor(source: Parcel) : super(source) {
+        internal constructor(source: Parcel) : super(source, SavedState::class.java.classLoader) {
             needsQSTooltipReshow = source.readBoolean()
         }
 
